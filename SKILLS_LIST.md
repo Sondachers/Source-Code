@@ -23,7 +23,6 @@
 ## 2. 기획·리서치·마케팅
 | 스킬 | 설명 |
 |---|---|
-| ⭐ competitive-platform-analysis | 경쟁작 범위 정하기 (설치한 경쟁 분석 스킬의 첫 단계) |
 | ⭐ market-research | 시장 조사, 경쟁 분석 |
 | ⭐ deep-research | 여러 웹 자료를 모아 출처 있는 조사 보고서 작성 |
 | ⭐ research-ops | 최신 정보 기반 조사 작업 흐름 |
@@ -31,7 +30,6 @@
 | ⭐ plan-orchestrate | 기획 문서를 단계별로 쪼개서 실행 명령으로 변환 |
 | ⭐ plan-canvas | 기획안을 브라우저에 띄워 메모 달고 승인하기 |
 | ⭐ council | 애매한 결정을 4가지 관점으로 토론해서 판단 |
-| ⭐ dev-team | 기획자·개발자·QA 등 역할별 팀 회의 시뮬레이션 |
 | ⭐ project-flow-ops | GitHub·Linear 이슈 정리와 진행 관리 |
 | ⭐ issue-review | GitHub 이슈(버그 리포트) 품질 검토 |
 | ralphinho-rfc-pipeline | 제안서(RFC)를 여러 작업으로 나눠 동시 진행 |
@@ -94,10 +92,6 @@
 ## 4. 디자인·UI·영상
 | 스킬 | 설명 |
 |---|---|
-| ⭐ make-interfaces-feel-better | 화면을 더 보기 좋고 쓰기 편하게 다듬는 디테일 |
-| ⭐ design-system | 색상·글꼴·버튼 규칙(디자인 시스템) 만들기와 점검 |
-| ⭐ ui-canvas | 화면 시안을 브라우저에 띄워 보며 수정 지시 |
-| ⭐ fal-ai-media | AI로 이미지·영상·소리 생성 |
 | frontend-design-direction | 웹 화면 디자인 방향 정하기 |
 | frontend-a11y | 리액트 화면 접근성 |
 | liquid-glass-design | iOS 26 유리 질감 디자인 |
