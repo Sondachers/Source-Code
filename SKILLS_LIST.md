@@ -109,9 +109,7 @@
 ## 5. AI 에이전트·Claude 설정
 | 스킬 | 설명 |
 |---|---|
-| ⭐ token-budget-advisor | 답변 길이를 골라 토큰 절약 |
 | ⭐ cost-tracking | Claude 토큰 사용량과 비용 확인 |
-| ⭐ strategic-compact | 적절한 때 대화 요약을 제안해서 토큰 절약 |
 | ⭐ safety-guard | 파일 삭제 같은 위험한 작업 막기 |
 | ⭐ skill-scout | 새 스킬 만들기 전에 있는 스킬부터 찾기 |
 | token-card | 토큰 사용량 카드 이미지 만들기 |
